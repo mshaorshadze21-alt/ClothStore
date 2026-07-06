@@ -1,4 +1,4 @@
-
+import { Link } from "react-router-dom"
 
 const NavBar = () => {
   return (
@@ -6,9 +6,10 @@ const NavBar = () => {
       <div className="flex gap-8">
         <span className="text-2xl"><i className="fa-solid fa-bars"></i></span>
         <span className="flex gap-6 text-xl">
-          <p>Home</p>
-          <p>Collections</p>
-          <p>New</p>
+          <Link to="/">Home</Link>
+          <a>Collections</a>
+          <Link to="/product">Products</Link>
+          <a>New</a>
         </span>
       </div>
 

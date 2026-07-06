@@ -1,6 +1,7 @@
 import Button from "./Button"
 import ArrowButton from "./ArrowButton"
 
+
 const Main = () => {
   return (
     <main className="w-full h-80 grid grid-cols-3 gap-20">
